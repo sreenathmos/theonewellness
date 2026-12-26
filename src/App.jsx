@@ -305,6 +305,12 @@ export default function App() {
               >
                 DOWNLOAD BROCHURE
               </a>
+              <a
+  href="/privacy-policy.html"
+  style={styles.actionButton}
+>
+  PRIVACY POLICY
+</a>
             </div>
           </div>
 
